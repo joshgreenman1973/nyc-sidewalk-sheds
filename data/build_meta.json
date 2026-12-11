@@ -1,15 +1,15 @@
 {
-  "built_at": "2026-12-09T22:33:05+00:00",
-  "build_seconds": 263.2,
+  "built_at": "2026-12-11T00:19:47+00:00",
+  "build_seconds": 381.8,
   "used_app_token": true,
   "source_rows": {
-    "active_permits": 7368,
-    "shed_history": 116168,
+    "active_permits": 7283,
+    "shed_history": 116282,
     "legacy_permits": 179868,
-    "pluto_bbls": 5641,
-    "fisp_bins": 2801,
+    "pluto_bbls": 5603,
+    "fisp_bins": 2780,
     "aep_bins": 3653,
-    "recent_job_bins": 65671,
-    "complaints_311": 148
+    "recent_job_bins": 65522,
+    "complaints_311": 146
   }
 }
